@@ -1,58 +1,55 @@
-# Phyoe Kyaw Than
-
-**Full-Stack & Mobile Application Developer**
-
-Software developer focused on building scalable web applications, robust APIs, and cross-platform mobile solutions. Experienced in modern backend architectures, responsive frontend interfaces, and hardware/IoT integrations.
-
----
-
-## Tech Stack & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
----
-
-## Featured Projects
-
-| Project | Description | Core Stack |
-| :--- | :--- | :--- |
-| **Smart Campus Management System** | IoT-enabled management platform capturing real-time telemetry from ESP32 nodes into a centralized web dashboard. | Flask, ESP32, Python, Tailwind CSS |
-| **getNaFood** | Full-stack food ordering platform featuring role-based access control with distinct client and administrative interfaces. | Flask, JavaScript, HTML5, CSS3 |
-| **mini-social-media** | Web application supporting user registration, authentication sessions, profile updates, and dynamic post publishing. | Flask, PythonAnywhere, Jinja2 |
-| **todo-app-flask** | Lightweight task management software implementing CRUD patterns and ORM database mapping. | Flask, SQLAlchemy, SQLite |
-| **Pure PHP Utilities** | Modular suite of web tools (file handling, QR code generation, age calculations) written in native PHP. | PHP, HTML5, CSS3 |
-
----
-
-## GitHub Statistics
+![Phyoe Kyaw Than • Full-stack and mobile developer](./profile.png)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PhyoeKyawThan&show_icons=true&theme=github_dark&count_private=true" alt="Phyoe Kyaw Than GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhyoeKyawThan&layout=compact&theme=github_dark&hide=html,css" alt="Top Languages" height="165" />
+  <a href="https://phyoekyawthan.tech"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:kyawthan.phyoe9@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/PhyoeKyawThan?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PhyoeKyawThan&theme=github_dark" alt="GitHub Streak" />
-</p>
+I write **Python** APIs and build web and mobile apps in **TypeScript**. For Smart Campus, I connected **ESP32** gate scanners to a dashboard that updates with each scan.
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PhyoeKyawThan/AssessMatrix">AssessMatrix</a></h3>
+      <p>Teachers schedule assessments and record marks. Students get a notification when their results are ready.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>Django</code></p>
+      <a href="https://github.com/PhyoeKyawThan/AssessMatrix">App</a> · <a href="https://github.com/PhyoeKyawThan/assessment_based_student_performance_analysis_system">API</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PhyoeKyawThan/ai-proxy-app">AI Gateway</a></h3>
+      <p>Customers try AI models and track usage. Admins verify KBZPay and WavePay payments before adding credits.</p>
+      <p><code>Python</code> <code>Flask</code> <code>SQLite</code></p>
+      <a href="https://github.com/PhyoeKyawThan/ai-proxy-app#developer-api">API guide</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PhyoeKyawThan/Lumina">Lumina</a></h3>
+      <p>Movie recommendations based on 100,000 MovieLens ratings, your favorite genres, searches and saved films.</p>
+      <p><code>FastAPI</code> <code>NumPy</code> <code>scikit-learn</code></p>
+      <a href="https://github.com/PhyoeKyawThan/Lumina#training">Model training</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PhyoeKyawThan/Smart-Campus-Management-System">Smart Campus</a></h3>
+      <p>Campus staff can monitor gate activity in real time, look up entry records by date and export daily PDF reports.</p>
+      <p><code>ESP32</code> <code>Flask</code> <code>Socket.IO</code></p>
+      <a href="https://github.com/PhyoeKyawThan/Smart-Campus-Management-System/blob/final-rocky/app/esp/controller.py">Device integration</a>
+    </td>
+  </tr>
+</table>
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Web & mobile | TypeScript, JavaScript, React, React Native, Expo, Tailwind CSS, Dart, Flutter |
+| Backend | Python, Django REST Framework, FastAPI, Flask, PHP, Laravel |
+| Data & ML | MySQL, SQLite, SQLAlchemy, NumPy, pandas, scikit-learn |
+| IoT & live data | ESP32, Socket.IO |
 
 ---
 
-## Contact & Profiles
-
-- **Email:** [kyawthan.phyoe9@gmail.com](mailto:kyawthan.phyoe9@gmail.com)
-- **GitHub:** [github.com/PhyoeKyawThan](https://github.com/PhyoeKyawThan)
-- **Portfolio:** [phyoekyawthan.tech](https://phyoekyawthan.tech)
+<p align="center">Have a project in mind? <a href="mailto:kyawthan.phyoe9@gmail.com">kyawthan.phyoe9@gmail.com</a></p>
